@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Take me to your heart",
+    "star": 3,
+    "image": "images/Take me to your heart.png",
+    "source": "images/Take Me To Your Heart (2014 Remastered Version).mp3"
+  },
+  {
+    "id": 2,
+    "name": "My Love",
+    "star": 3,
+    "image": "images/mylove.png",
+    "source": "images/My Love (Radio Edit).mp3"
+  },
+  {
+    "id": 3,
+    "name": "Cry On my shoulder",
+    "star": 3,
+    "image": "images/Cry On my shoulder.png",
+    "source": "images/Cry On My Shoulder.mp3"
+  },
+  {
+    "id": 4,
+    "name": "Breathless",
+    "star": 3,
+    "image": "images/Breathless.png",
+    "source": "images/Breathless.mp3"
+  }
+]
